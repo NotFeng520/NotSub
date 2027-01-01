@@ -1,15 +1,31 @@
-# W-Sub build
+# NotSub 2.2
 
-Unsigned IPA build of [WuBarlynn/W-Sub](https://github.com/WuBarlynn/W-Sub)
-(native Swift subscription manager, encrypted local vault file, no account/server).
+订阅管理 App（中文版），本地加密、无账号，数据只存在你的手机里。作者：NotFeng520。
 
-- Source archive: `wsub-source.zip` (upstream source as-is, LICENSE retained;
-  screenshots removed to keep the archive small)
-- The app is already Simplified Chinese with CNY (人民币) as the default
-  primary currency and first in the currency catalog, so no localization
-  changes were needed.
-- Workflow `.github/workflows/build-ipa.yml` builds on macos-26 with
-  `xcodebuild -scheme WSubscription`, code signing disabled, and uploads
-  `W-Sub-unsigned.ipa` as the `W-Sub-unsigned-ipa` artifact (30 days).
-- The IPA is unsigned: sign it yourself (AltStore / SideStore / etc.) before
-  installing. iOS 18+.
+## 功能
+
+- 首页：本月支出深墨主卡、智能洞察（未来 7 天待扣/全年预计/最贵订阅）、接下来扣费清单、每月预算、扣费分布
+- 日历：纵向滚动月份，扣费标在日期格上，点日期看当天清单
+- 资料库：状态文字页签筛选（带数量）、双列/整行双样式同卡形变、排序（到期/月均/名称）、下拉搜索
+- 添加：App Store 搜索导入（自动带图标）、模板导入、直接新建，自定义图标可更换
+- 详情：点阵已订阅天数、支出统计、扣费事件、提醒计划
+- 提醒：提前天数与提醒时间可自己选
+- 背景与主题：预设背景（纸面/深墨/星夜）+ 自选图片背景（遮罩可调），8 个预设主题色 + 自选颜色
+- 设置页品牌卡为幻阁 Q 版形象
+- 隐私：本地加密文件，密码/Face ID 解锁，无服务器无第三方 SDK
+- 界面：墨金原创布局，系统原生液态玻璃底栏（iOS 26）
+
+## 2.2 更新了什么
+
+- 软件更名为 NotSub，仓库更名为 NotSub
+- 设置页品牌卡换成幻阁 Q 版形象
+- 自定义主题模块升级为背景与主题：可换预设背景、可自选图片做背景并调遮罩
+
+## 2.2 优化了什么
+
+- 仓库说明与 Release 只保留最新版，旧说明全部清理
+- 背景图片本地保存，不上传，覆盖安装不丢
+
+## 安装
+
+未签名 IPA（NotSub.ipa），自签覆盖安装不丢数据，自定义图标保留。最低 iOS 18。
